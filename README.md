@@ -36,6 +36,15 @@ Currently, I am working on **haraStock**, a collaborative final year project foc
 | [**smartHabit (HabitForge)**](https://github.com/mitbol22/smartHabit) | Collaborative full-stack web application for habit tracking, gamification and social accountability. Repository by [@mitbol22](https://github.com/mitbol22). |
 | [**haraStock**](https://github.com/mitbol22/haraStock) | Collaborative final year project: a smart inventory management system designed for SMEs, with stock forecasting, expiry tracking and supplier coordination. Repository by [@mitbol22](https://github.com/mitbol22). *In progress.* |
 
+## Certifications & Training
+
+| Certificate | Issuing Organization | Issued |
+| :--- | :--- | :--- |
+| CCNA: Switching, Routing, and Wireless Essentials | Cisco Networking Academy | January 2026 |
+| CCNA: Introduction to Networks | Cisco Networking Academy | June 2025 |
+
+View certificates in the Licenses & Certifications section of my [LinkedIn profile](https://www.linkedin.com/in/ahmad-abbas-374288369/).
+
 ## Connect with Me
 
 [LinkedIn](https://www.linkedin.com/in/ahmad-abbas-374288369/) · [GitHub](https://github.com/AbbasMasnadi)
