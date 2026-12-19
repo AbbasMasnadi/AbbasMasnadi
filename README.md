@@ -1,4 +1,4 @@
-# Ahmad Abbas bin Masnadi
+# Abbas here! 👋
 
 **Third-year IT Undergraduate | International Islamic University Malaysia (IIUM)**
 
