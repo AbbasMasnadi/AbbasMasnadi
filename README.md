@@ -12,7 +12,7 @@ Bachelor of Information Technology (Honours)
 
 I am a third-year Information Technology student at IIUM with a strong interest in software development and building practical digital solutions. I enjoy applying my programming knowledge through academic projects, collaborative development and hands-on problem solving.
 
-Currently, I am working on **haraStock**, my final year project focused on smarter inventory management for small and medium-sized enterprises.
+Currently, I am working on **haraStock**, a collaborative final year project focused on smarter inventory management for small and medium-sized enterprises.
 
 ## Programming Languages & Technologies
 
@@ -21,15 +21,20 @@ Currently, I am working on **haraStock**, my final year project focused on smart
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## Featured Projects
 
 | Project | Description |
 | :--- | :--- |
-| [**Order JE!**](https://github.com/AbbasMasnadi/Orderjemobileappprototype) | Mobile application prototype developed from a UI/UX design. *Private repository.* |
-| [**smartHabit (HabitForge)**](https://github.com/mitbol22/smartHabit) | Collaborative full-stack web application for habit tracking, gamification and social accountability. |
-| [**haraStock**](https://github.com/mitbol22/haraStock) | Final year project: a smart inventory management system designed for SMEs, with stock forecasting, expiry tracking and supplier coordination. *In progress.* |
+| [**Order JE!**](https://github.com/AbbasMasnadi/Orderjemobileappprototype) | Mobile application prototype developed from a UI/UX design. |
+| [**smartHabit (HabitForge)**](https://github.com/mitbol22/smartHabit) | Collaborative full-stack web application for habit tracking, gamification and social accountability. Repository by [@mitbol22](https://github.com/mitbol22). |
+| [**haraStock**](https://github.com/mitbol22/haraStock) | Collaborative final year project: a smart inventory management system designed for SMEs, with stock forecasting, expiry tracking and supplier coordination. Repository by [@mitbol22](https://github.com/mitbol22). *In progress.* |
 
 ## Connect with Me
 
