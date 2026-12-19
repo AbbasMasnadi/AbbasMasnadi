@@ -1,4 +1,10 @@
 ## Hi there 👋
+## About me
+## Languages and technologies
+## Featured projects
+## Github statistics
+## LinkedIn
+
 
 <!--
 **AbbasMasnadi/AbbasMasnadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
