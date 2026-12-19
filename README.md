@@ -4,7 +4,8 @@
 
 Bachelor of Information Technology (Honours)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-abbas-374288369/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-abbas-374288369/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbbasMasnadi)
 
 ---
 
@@ -48,4 +49,5 @@ View certificates in the Licenses & Certifications section of my [LinkedIn profi
 
 ## Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/ahmad-abbas-374288369/) · [GitHub](https://github.com/AbbasMasnadi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-abbas-374288369/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbbasMasnadi)
